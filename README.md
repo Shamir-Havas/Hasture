@@ -65,7 +65,7 @@ The objective is to turn operational data into **actionable hospital-management 
 
 The main hospital dashboard combines inventory activity, demand forecasting, and ward availability into one operational view.
 
-![Hospital Operations Dashboard](images/admin_dashboard.png)
+![Hospital Operations Dashboard](admin_dashboard.png)
 
 ### Dashboard capabilities
 
