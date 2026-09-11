@@ -65,7 +65,7 @@ The goal is to transform operational records into **actionable inventory and hos
 
 The hospital dashboard brings inventory activity, demand forecasting, and ward availability together in a single operational view.
 
-![Hospital Operations Dashboard](admin dashboard.png)
+![Hospital Operations Dashboard](images/admin%20dashboard.png)
 
 ### What the dashboard communicates
 
